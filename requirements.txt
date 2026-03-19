@@ -1,0 +1,20 @@
+# Core LangChain packages
+langchain==1.2.12
+langchain-community==0.4.1
+langchain-huggingface==1.2.1
+
+# HuggingFace packages
+transformers==5.3.0
+huggingface_hub==1.7.1
+sentence-transformers==5.3.0
+
+# Supporting dependencies
+accelerate>=0.20.0
+torch>=2.0.0
+einops>=0.6.1
+
+# Vector store for RAG
+faiss-cpu>=1.7.4
+
+# Utilities
+python-dotenv>=1.0.0
